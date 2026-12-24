@@ -14,11 +14,6 @@ docker compose up -d --scale web=3
 
 ## Captures d'écran d'exécution
 
-### 1. Service `web` Node.js/Express exécuté en live sur le port `8080`
-![Service `web` Node.js/Express exécuté en live sur le port `8080`](screenshots/01-service-web-live-8080.png)
-
-### 2. Validation `docker compose config --services` et définition YAML
-![Validation `docker compose config --services` et définition YAML](screenshots/02-docker-compose-validation.png)
-
-### 3. Service API Flask connecté à PostgreSQL (`db:5432`)
-![Service API Flask connecté à PostgreSQL (`db:5432`)](screenshots/03-api-flask-postgresql.png)
+<img width="983" height="399" alt="03-api-flask-postgresql" src="https://github.com/user-attachments/assets/8b244e74-e9fb-4f85-9c37-1a6f94f2ef8e" />
+<img width="983" height="399" alt="02-docker-compose-validation" src="https://github.com/user-attachments/assets/a3aec2f0-c66d-4546-8104-3ae7b05b0b76" />
+<img width="1280" height="800" alt="01-service-web-live-8080" src="https://github.com/user-attachments/assets/44d46295-cc91-4d32-8820-1468a268fa90" />
