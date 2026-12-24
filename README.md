@@ -1,6 +1,5 @@
 # Lab 10 Git : Docker Compose — Déploiement d'une application multi-conteneurs
 
-Dépôt : `https://github.com/lahsainiyassine/lab10-git`
 
 Architecture multi-conteneurs (`web` Node.js/Express, `api` Python Flask `/`, `/data`, `/hello`, et `db` PostgreSQL 15 avec volume `pgdata` sur réseau bridge `appnet`) orchestrée via `docker-compose.yml`.
 
